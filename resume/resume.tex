@@ -1,0 +1,97 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault,lining,tabular]{carlito} % metric clone of Calibri
+\usepackage[margin=0.5in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+\definecolor{linkblue}{HTML}{1155CC}
+\definecolor{rulegray}{HTML}{888888}
+
+\usepackage[colorlinks=true,urlcolor=linkblue,pdftitle={Junseo Yang - Resume},pdfauthor={Junseo Yang}]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\frenchspacing
+
+\setlist[itemize]{label=\textbullet, leftmargin=14.4bp, labelsep=6bp, nosep}
+
+\newcommand{\entry}[2]{#1\hfill #2\par}
+\newcommand{\sectionhead}[1]{\par\vspace{7pt}{\bfseries\MakeUppercase{#1}}\par\vspace{2pt}{\color{rulegray}\hrule height 0.8pt}\vspace{4pt}}
+
+\begin{document}
+\fontsize{11bp}{15.44bp}\selectfont
+
+{\centering
+  {\bfseries\fontsize{18bp}{22bp}\selectfont Junseo Yang\par}
+  \vspace{2pt}
+  \href{mailto:junseo.yang.dev@gmail.com}{junseo.yang.dev@gmail.com} \textbar{}
+  \href{https://www.linkedin.com/in/junseo-yang}{linkedin.com/in/junseo-yang} \textbar{}
+  \href{https://github.com/junseo-yang}{github.com/junseo-yang} \textbar{}
+  \href{https://junseo-yang.github.io/}{junseo-yang.github.io}\par}
+
+\sectionhead{Education}
+\entry{\textbf{McMaster University} -- B.Tech, Software Engineering Technology}{Jan 2027 -- Expected 2029}
+\entry{\textbf{Conestoga College} -- Computer Programming and Analysis, High Distinction, GPA 3.98/4.00}{Sep 2020 -- May 2024}
+\begin{itemize}
+  \item Relevant courses: Systems Project, Systems Analysis \& Design, Microsoft/Java Enterprise Applications, Network Operating Systems, Software Quality Assurance, Mobile Applications, Database SQL, Computer Security
+  \item 2022/2023 Volunteer Note Taker Program (\href{https://drive.google.com/file/d/1iqXFv5N4S7P00dPASnPHNpbK4QXmwi_a/view?usp=sharing}{Certification})
+\end{itemize}
+
+\sectionhead{Skills}
+\textbf{Languages:} Ruby, Python, TypeScript/JavaScript, C\#, SQL\par
+\textbf{Frameworks:} Ruby on Rails, Next.js, React, Flask, ASP.NET Core\par
+\textbf{Data \& DevOps:} PostgreSQL, MongoDB, Microsoft SQL Server, Docker, GitLab CI/CD, Linux (RHEL)\par
+\textbf{AI \& APIs:} OpenAI API, Slack API, JIRA API\par
+
+\sectionhead{Experience}
+\entry{\textbf{Software Developer (Permanent Full-time)} -- Bell Canada}{Jun 2024 -- Present}
+\begin{itemize}
+  \item Primed \textbf{Koalify (RDQ)}, a certification platform, validating network functionalities for maintenance releases and OS upgrades on \textbf{100+} in-market wireless products and supporting technical product owners to issue technical approvals
+  \item Developed \textbf{Anritsu}, a network simulator, automating functional test cases and saving \textbf{900+ hrs} over \textbf{300+} devices/year
+\end{itemize}
+
+\entry{\textbf{Software Developer (Co-op)} -- Bell Canada}{May 2022 -- Aug 2023}
+\begin{itemize}
+  \item Developed \textbf{Devium} to automate human interaction on consumer devices to validate network capability and stability
+  \item Automated \textbf{40\%} of confidence test cases and \textbf{75\%} of device certification test cases, saving \textbf{76 hrs} per device monthly
+  \item Implemented \textbf{Devium Uptime}, a microservice monitoring tool, with \textbf{Ruby, Cron, GitLab CI/CD} and \textbf{Docker}, reducing service outage response time and ensuring service reliability by enabling developer notification through \textbf{Slack API}
+  \item Initiated a \textbf{Koalify (RDQ)} plugin, a modularized project management web app, to support bulk JIRA ticket management through API, converting 6 hrs of manual work into 0.2 hrs of automation supporting \textbf{1750 hrs} over \textbf{300+} devices/year
+  \item Delivered a presentation introducing internal products targeting the entire organization, promoting the business value of UI automation and identifying \textbf{4+} potential internal team customers
+\end{itemize}
+
+\sectionhead{Projects}
+\entry{\textbf{asdf} -- Open-source contribution \textbar{} \href{https://asdf-vm.com/}{asdf-vm.com} \textbar{} \href{https://github.com/asdf-vm/asdf/pull/1757}{github.com/asdf-vm/asdf/pull/1757}}{May 2024}
+\begin{itemize}
+  \item Extendable version manager with support for Ruby, Node.js, Elixir, Erlang \& more
+  \item Implemented Korean translation documentation for a \textbf{20,000}-starred open-source project
+\end{itemize}
+
+\entry{\textbf{Salon Rium Coiffure (feat.\ AI virtual hairstyle)} -- Capstone \textbar{} \href{https://github.com/junseo-yang/salon-rium-coiffure}{github.com/junseo-yang/salon-rium-coiffure}}{Jan -- Apr 2024}
+\begin{itemize}
+  \item Developed an AI-powered virtual hairstyle application for a hair salon, presenting to an audience of \textbf{200} professionals
+  \item Led a team of 3 to implement crucial hair salon features and AI virtual hairstyling using \textbf{Next.js}, \textbf{MongoDB}, and \textbf{Vercel}
+\end{itemize}
+
+\entry{\textbf{Virtual Game Store} -- Academic \textbar{} \href{https://github.com/junseo-yang/virtual-game-store}{github.com/junseo-yang/virtual-game-store}}{Jan -- Apr 2024}
+\begin{itemize}
+  \item Created a Virtual Game Store App with ASP.NET Core MVC and Microsoft SQL Server and managed the entire project
+  \item Led a team of 4 implementing features of authentication, entity management, wishlist, review, cart, and download
+\end{itemize}
+
+\entry{\textbf{AI Terms \& Condition Manager} -- Bell Geekfest 2023 Hackathon \textbar{} \href{https://github.com/junseo-yang/BellGeekfest2023}{github.com/junseo-yang/BellGeekfest2023}}{Sep 2023}
+\begin{itemize}
+  \item Led a team of 4, implementing a terms \& conditions managing solution to enlighten users about data privacy
+  \item Implemented a Chrome extension with \textbf{React} and \textbf{Flask}, leveraging \textbf{OpenAI API} to summarize highlighted paragraphs
+\end{itemize}
+
+\entry{\textbf{Let's recycle masks during COVID-19} -- Bell Geekfest 2021 Hackathon \textbar{} \href{https://sanghwasuh.github.io/}{sanghwasuh.github.io}}{Sep 2021}
+\begin{itemize}
+  \item Led a team of 4, implementing a mask recycling solution to support business/individual eco-friendly decision-making
+  \item Built a \textbf{Ruby Jekyll} web app to warn about the plastic mask waste surge and promote recycling disposables properly
+  \item Dockerized the app to establish a consistent and seamless development environment between team members
+\end{itemize}
+
+\end{document}
