@@ -18,7 +18,6 @@
 
 \setlist[itemize]{label=\textbullet, leftmargin=14.4bp, labelsep=6bp, nosep}
 
-\newcommand{\entry}[2]{#1\hfill #2\par}
 \newcommand{\sectionhead}[1]{\par\vspace{7pt}{\bfseries\MakeUppercase{#1}}\par\vspace{2pt}{\color{rulegray}\hrule height 0.8pt}\vspace{4pt}}
 
 \begin{document}
@@ -27,71 +26,61 @@
 {\centering
   {\bfseries\fontsize{18bp}{22bp}\selectfont Junseo Yang\par}
   \vspace{2pt}
-  \href{mailto:junseo.yang.dev@gmail.com}{junseo.yang.dev@gmail.com} \textbar{}
+  \href{mailto:jsy724724@gmail.com}{jsy724724@gmail.com} \textbar{}
   \href{https://www.linkedin.com/in/junseo-yang}{linkedin.com/in/junseo-yang} \textbar{}
   \href{https://github.com/junseo-yang}{github.com/junseo-yang} \textbar{}
   \href{https://junseo-yang.github.io/}{junseo-yang.github.io}\par}
 
-\sectionhead{Education}
-\entry{\textbf{McMaster University} -- B.Tech, Software Engineering Technology}{Jan 2027 -- Expected 2029}
-\entry{\textbf{Conestoga College} -- Computer Programming and Analysis, High Distinction, GPA 3.98/4.00}{Sep 2020 -- May 2024}
-\begin{itemize}
-  \item Relevant courses: Systems Project, Systems Analysis \& Design, Microsoft/Java Enterprise Applications, Network Operating Systems, Software Quality Assurance, Mobile Applications, Database SQL, Computer Security
-  \item 2022/2023 Volunteer Note Taker Program (\href{https://drive.google.com/file/d/1iqXFv5N4S7P00dPASnPHNpbK4QXmwi_a/view?usp=sharing}{Certification})
-\end{itemize}
-
-\sectionhead{Skills}
-\textbf{Languages:} Ruby, Python, TypeScript/JavaScript, C\#, SQL\par
-\textbf{Frameworks:} Ruby on Rails, Next.js, React, Flask, ASP.NET Core\par
-\textbf{Data \& DevOps:} PostgreSQL, MongoDB, Microsoft SQL Server, Docker, GitLab CI/CD, Linux (RHEL)\par
-\textbf{AI \& APIs:} OpenAI API, Slack API, JIRA API\par
+\sectionhead{Summary}
+Full-stack web developer with 3+ years at Bell Canada (including co-op) and technical lead for a Ruby on Rails and PostgreSQL platform serving 170+ users: frontend, backend, security, and the data layer of an MCP-based AI agent.\par
 
 \sectionhead{Experience}
-\entry{\textbf{Software Developer (Permanent Full-time)} -- Bell Canada}{Jun 2024 -- Present}
+\textbf{Bell Canada} \textbar{} \textbf{Software Developer}\hfill 06/2024 -- Present\par
 \begin{itemize}
-  \item Primed \textbf{Koalify (RDQ)}, a certification platform, validating network functionalities for maintenance releases and OS upgrades on \textbf{100+} in-market wireless products and supporting technical product owners to issue technical approvals
-  \item Developed \textbf{Anritsu}, a network simulator, automating functional test cases and saving \textbf{900+ hrs} over \textbf{300+} devices/year
+  \item Enabled certification of 74+ new devices and 1,700+ software updates in 2025--2026 on Koalify (RDQ), a Ruby on Rails and PostgreSQL application for 170+ users, as technical lead owning its architecture, code reviews, and production
+  \item Saved 70+ h/week for 70+ users across 3,000+ log files (10+ MB each) by architecting and building Log Search through spec-driven development in Rails and JavaScript, with regex and AND/OR queries and live WebSocket progress
+  \item Eliminated manual vendor software downloads (400+ GB/week, files up to 20 GB) by building Koalify's SFTP feature with async jobs and a progress UI, and cut a 7.9 GB transfer from 4.9 h to 1.1 h by tuning SFTP throughput
+  \item Delivered self-service natural-language device queries to 100+ internal users and leadership by engineering the BigQuery pipeline for Koalify AI, an MCP-based agent: PostgreSQL to Parquet, NDA data removed, near-zero cost
+  \item Drove 20 repos to 100\% compliance with corporate security controls by integrating SonarQube (SAST) and Prisma Cloud (SCA) into a shared GitLab CI/CD template and replacing manual asset tracking with ServiceNow Discovery
+  \item Mitigated 250+ vulnerabilities, including 15+ critical/high findings, by fixing an IDOR, missing access control on 7 endpoints, and host header injection, enforcing CSP and security headers, and securing session cookies
+  \item Hardened Koalify, cutting IaC scan failures 99.6\% (1,409 to 5) and retiring end-of-life RHEL 7 and Rails 5.2, by upgrading to RHEL 9, porting 18 plugins to Rails 8.1 and Ruby 3.4, and replacing password login with SAML SSO
+  \item Accelerated 5G test cycles 2.4x (126 to 52.5 min) for 5 VoNR test cases by rebuilding legacy network-simulator automation as ATLAS, a Ruby framework with a modular SCPI layer, log-backed verdicts, and support for major OEMs
 \end{itemize}
 
-\entry{\textbf{Software Developer (Co-op)} -- Bell Canada}{May 2022 -- Aug 2023}
+\vspace{4pt}
+\textbf{Bell Canada} \textbar{} \textbf{Software Developer (Co-op)}\hfill 05/2022 -- 08/2023\par
 \begin{itemize}
-  \item Developed \textbf{Devium} to automate human interaction on consumer devices to validate network capability and stability
-  \item Automated \textbf{40\%} of confidence test cases and \textbf{75\%} of device certification test cases, saving \textbf{76 hrs} per device monthly
-  \item Implemented \textbf{Devium Uptime}, a microservice monitoring tool, with \textbf{Ruby, Cron, GitLab CI/CD} and \textbf{Docker}, reducing service outage response time and ensuring service reliability by enabling developer notification through \textbf{Slack API}
-  \item Initiated a \textbf{Koalify (RDQ)} plugin, a modularized project management web app, to support bulk JIRA ticket management through API, converting 6 hrs of manual work into 0.2 hrs of automation supporting \textbf{1750 hrs} over \textbf{300+} devices/year
-  \item Delivered a presentation introducing internal products targeting the entire organization, promoting the business value of UI automation and identifying \textbf{4+} potential internal team customers
+  \item Sustained 100\% uptime for Devium, the team's device-testing platform, by building Devium Uptime, a Dockerized Ruby health-check service with Slack alerts, device-disconnect detection, and scheduled FOTA update jobs
+  \item Eliminated 5-min manual JIRA setup for 2,000+ device certifications (Day 1 NPI, Day 2 updates) since 2022, saving 170+ h, by building Ruby on Rails hooks in Koalify that create tickets and team sub-tasks via the JIRA REST API
 \end{itemize}
 
 \sectionhead{Projects}
-\entry{\textbf{asdf} -- Open-source contribution \textbar{} \href{https://asdf-vm.com/}{asdf-vm.com} \textbar{} \href{https://github.com/asdf-vm/asdf/pull/1757}{github.com/asdf-vm/asdf/pull/1757}}{May 2024}
+\textbf{asdf} \textbar{} Multi-language version manager (25K+ GitHub stars) \textbar{} \href{https://github.com/asdf-vm/asdf/pull/1757}{github.com/asdf-vm/asdf/pull/1757}\hfill 05/2024\par
 \begin{itemize}
-  \item Extendable version manager with support for Ruby, Node.js, Elixir, Erlang \& more
-  \item Implemented Korean translation documentation for a \textbf{20,000}-starred open-source project
+  \item Translated the full documentation (16 pages) into Korean; merged and published on asdf-vm.com
 \end{itemize}
 
-\entry{\textbf{Salon Rium Coiffure (feat.\ AI virtual hairstyle)} -- Capstone \textbar{} \href{https://github.com/junseo-yang/salon-rium-coiffure}{github.com/junseo-yang/salon-rium-coiffure}}{Jan -- Apr 2024}
+\vspace{4pt}
+\textbf{Salon Rium Coiffure} \textbar{} Salon app with AI try-on \textbar{} \href{https://github.com/junseo-yang/salon-rium-coiffure}{github.com/junseo-yang/salon-rium-coiffure}\hfill 01/2024 -- 04/2024\par
 \begin{itemize}
-  \item Developed an AI-powered virtual hairstyle application for a hair salon, presenting to an audience of \textbf{200} professionals
-  \item Led a team of 3 to implement crucial hair salon features and AI virtual hairstyling using \textbf{Next.js}, \textbf{MongoDB}, and \textbf{Vercel}
+  \item Led a team of 3 building it with TypeScript, Next.js, Prisma, and MongoDB; presented to 200 professionals
 \end{itemize}
 
-\entry{\textbf{Virtual Game Store} -- Academic \textbar{} \href{https://github.com/junseo-yang/virtual-game-store}{github.com/junseo-yang/virtual-game-store}}{Jan -- Apr 2024}
+\vspace{4pt}
+\textbf{AI Terms \& Conditions Manager} \textbar{} Bell Geekfest 2023 hackathon \textbar{} \href{https://github.com/junseo-yang/BellGeekfest2023}{github.com/junseo-yang/BellGeekfest2023}\hfill 09/2023\par
 \begin{itemize}
-  \item Created a Virtual Game Store App with ASP.NET Core MVC and Microsoft SQL Server and managed the entire project
-  \item Led a team of 4 implementing features of authentication, entity management, wishlist, review, cart, and download
+  \item Led a team of 4; built the Flask (Python) backend and OpenAI prompts for a Chrome extension that summarizes T\&Cs
 \end{itemize}
 
-\entry{\textbf{AI Terms \& Condition Manager} -- Bell Geekfest 2023 Hackathon \textbar{} \href{https://github.com/junseo-yang/BellGeekfest2023}{github.com/junseo-yang/BellGeekfest2023}}{Sep 2023}
+\sectionhead{Education}
+\textbf{Conestoga College} \textbar{} Computer Programming and Analysis \textbar{} High Distinction\hfill 09/2020 -- 05/2024\par
 \begin{itemize}
-  \item Led a team of 4, implementing a terms \& conditions managing solution to enlighten users about data privacy
-  \item Implemented a Chrome extension with \textbf{React} and \textbf{Flask}, leveraging \textbf{OpenAI API} to summarize highlighted paragraphs
+  \item 2022/2023 Volunteer Note Taker Program for academic accommodation (\href{https://drive.google.com/file/d/1iqXFv5N4S7P00dPASnPHNpbK4QXmwi_a/view?usp=sharing}{Certification})
 \end{itemize}
 
-\entry{\textbf{Let's recycle masks during COVID-19} -- Bell Geekfest 2021 Hackathon \textbar{} \href{https://sanghwasuh.github.io/}{sanghwasuh.github.io}}{Sep 2021}
-\begin{itemize}
-  \item Led a team of 4, implementing a mask recycling solution to support business/individual eco-friendly decision-making
-  \item Built a \textbf{Ruby Jekyll} web app to warn about the plastic mask waste surge and promote recycling disposables properly
-  \item Dockerized the app to establish a consistent and seamless development environment between team members
-\end{itemize}
+\sectionhead{Skills}
+\makebox[0.55\linewidth][l]{\textbf{Language:} Ruby, Python, JavaScript, TypeScript, HTML/CSS}\textbf{Data:} PostgreSQL, MongoDB, BigQuery, Parquet\par
+\makebox[0.55\linewidth][l]{\textbf{Framework:} Ruby on Rails, React, Next.js, Flask}\textbf{DevOps:} Docker, GitLab CI/CD, Nginx, OpenShift, RHEL\par
+\makebox[0.55\linewidth][l]{\textbf{AI:} Model Context Protocol (MCP), OpenAI API}\textbf{Security:} SonarQube (SAST), Prisma Cloud (SCA)\par
 
 \end{document}
