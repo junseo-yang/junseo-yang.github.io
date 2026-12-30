@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunkportfolio_app)?globalThis.webpackChunkportfolio_app:globalThis.webpackChunkportfolio_app=[]).push([[660],{7660(a,o,r){r.r(o);r(5043),r(4050);var l=r(579);const p=function(a){const{title:o}=a;return(0,l.jsx)("div",{className:"header",children:o})};r.d(o,["default",0,p])}}]);
+//# sourceMappingURL=660.20c05c32.chunk.js.map

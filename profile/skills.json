@@ -13,6 +13,10 @@
                     "title": "C#"
                 },
                 {
+                    "icon": "images/skills/postgres.svg",
+                    "title": "PostgreSQL"
+                },
+                {
                     "icon": "images/skills/kotlin.svg",
                     "title": "Kotlin"
                 },
@@ -33,10 +37,6 @@
                     "title": "Swift"
                 },
                 {
-                    "icon": "images/skills/postgres.svg",
-                    "title": "PostgreSQL"
-                },
-                {
                     "icon": "images/skills/mongodb.svg",
                     "title": "MongoDB"
                 }
@@ -50,6 +50,10 @@
                     "title": "Ruby on Rails"
                 },
                 {
+                    "icon": "images/skills/dot-net.svg",
+                    "title": ".NET"
+                },
+                {
                     "icon": "images/skills/nextjs.svg",
                     "title": "Next.js"
                 },
@@ -60,10 +64,6 @@
                 {
                     "icon": "images/skills/angular.svg",
                     "title": "Angular"
-                },
-                {
-                    "icon": "images/skills/dot-net.svg",
-                    "title": ".NET"
                 },
                 {
                     "icon": "images/skills/cordova.svg",
@@ -91,28 +91,32 @@
             "title": "Tools & Platforms",
             "items": [
                 {
-                    "icon": "images/skills/nodejs.svg",
-                    "title": "Nodejs"
-                },
-                {
-                    "icon": "images/skills/vercel.png",
-                    "title": "Vercel"
-                },
-                {
                     "icon": "images/skills/linux.svg",
                     "title": "Linux"
                 },
                 {
-                    "icon": "images/skills/git.svg",
-                    "title": "Git"
+                    "icon": "images/skills/rhel.svg",
+                    "title": "RHEL"
+                },
+                {
+                    "icon": "images/skills/docker.svg",
+                    "title": "Docker"
                 },
                 {
                     "icon": "images/skills/gitlab.svg",
                     "title": "Gitlab"
                 },
                 {
-                    "icon": "images/skills/docker.svg",
-                    "title": "Docker"
+                    "icon": "images/skills/git.svg",
+                    "title": "Git"
+                },
+                {
+                    "icon": "images/skills/nodejs.svg",
+                    "title": "Nodejs"
+                },
+                {
+                    "icon": "images/skills/vercel.png",
+                    "title": "Vercel"
                 }
             ]
         }
